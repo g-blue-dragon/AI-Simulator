@@ -27,7 +27,7 @@ npm run dev
 
 ```
 
-- Testing
+- Testing AI Conversation Simulator
 
 http://localhost:3000/api/hello
 http://localhost:3000/api/ping-n8n
