@@ -28,7 +28,9 @@ npm run dev
 
 ```
 
-- Testing AI Conversation Simulator
 
-http://localhost:3000/api/hello
-http://localhost:3000/api/ping-n8n
+Testing AI Conversation Simulator
+- api/ping-n8n
+- api/test-supabase
+- api/test-gptmaker
+- api/test-elevenlabs

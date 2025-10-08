@@ -1,9 +1,3 @@
-## Testing
-- api/ping-n8n
-- api/test-supabase
-- api/test-gptmaker
-- api/test-elevenlabs
-
 # Environment Variables Setup
 
 To use the user management features (delete and verify), you need to add the Supabase Service Role Key to your environment variables.
