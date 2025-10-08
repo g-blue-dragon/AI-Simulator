@@ -1,6 +1,8 @@
 ## Testing
 - api/ping-n8n
 - api/test-supabase
+- api/test-gptmaker
+- api/test-elevenlabs
 
 # Environment Variables Setup
 
